@@ -43,7 +43,7 @@ The core rule: **a pixel's colour must not depend on where it was captured from.
 
 | Item | Number | Why it matters |
 | --- | --- | --- |
-| Probe cell size | 2 m | 1 m cells cost 9 to 14 ms walking in Sponza |
+| Probe cell size | 2 m | 1 m cells cost 9 to 14 ms walking in some tests |
 | Band Light v2 | +2.6 GB video memory | Turn it off on GPUs with little video memory |
 | Moving lights | About +5 ms while they move | Every face in view re-captures |
 | Eye probe | About 5 ms | Draws only the faces in view |
