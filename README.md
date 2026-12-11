@@ -19,7 +19,7 @@
     )_ \__;      ";"          :_ ;  \_\       `,','
     :__\  \    * `,'*         \  \  :  \   *  8`;'*  *
         `^'     \ :/           `^'  `-^-'   \v/ :  \/
-                                                          Bill Ames
+                                                                  ASCII by Bill Ames
 ```
 
 *Lazy visuals for a lazy cow. Graze on pixel art you didn't have to draw.*
