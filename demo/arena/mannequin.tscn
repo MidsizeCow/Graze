@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://demo/assets/Modular Character Outfits - Fantasy[Standard]/Exports/glTF (Godot-Unreal)/Outfits/Male_Ranger.gltf" id="1_2hefi"]
+
+[node name="Mannequin" type="CharacterBody3D" unique_id=108578833 groups=["enemies"]]
+
+[node name="Model" type="Node3D" parent="." unique_id=835454001 instance=ExtResource("1_2hefi")]
+transform = Transform3D(-2, 0, -1.7484555e-07, 0, 2, 0, 1.7484555e-07, 0, -2, 0, 0, 0)

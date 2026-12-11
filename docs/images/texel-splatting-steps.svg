@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 180" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" role="img" aria-label="Pixels belong to the world, not the screen">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8f98"/></marker></defs>
+<rect width="760" height="180" fill="#ffffff"/>
+<text x="24" y="34" font-size="15" font-weight="600" fill="#1f2328">Pixels belong to the world, not the screen</text>
+<path d="M184 108H208" fill="none" stroke="#8a8f98" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M368 108H392" fill="none" stroke="#8a8f98" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M552 108H576" fill="none" stroke="#8a8f98" stroke-width="1.25" marker-end="url(#a)"/>
+<rect x="24" y="60" width="160" height="96" rx="8" fill="none" fill-opacity="1" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="104.0" y="84" text-anchor="middle" font-weight="600" fill="#1f2328">1. Snap</text>
+<text x="104.0" y="106" text-anchor="middle" font-size="11.5" fill="#59636e">Probe jumps to the</text>
+<text x="104.0" y="122" text-anchor="middle" font-size="11.5" fill="#59636e">grid point nearest</text>
+<text x="104.0" y="138" text-anchor="middle" font-size="11.5" fill="#59636e">the camera (2 m)</text>
+<rect x="208" y="60" width="160" height="96" rx="8" fill="none" fill-opacity="1" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="288.0" y="84" text-anchor="middle" font-weight="600" fill="#1f2328">2. Capture</text>
+<text x="288.0" y="106" text-anchor="middle" font-size="11.5" fill="#59636e">Renders 6 faces,</text>
+<text x="288.0" y="122" text-anchor="middle" font-size="11.5" fill="#59636e">lined up with the</text>
+<text x="288.0" y="138" text-anchor="middle" font-size="11.5" fill="#59636e">world, at low res</text>
+<rect x="392" y="60" width="160" height="96" rx="8" fill="#4f6bed" fill-opacity="0.12" stroke="#4f6bed" stroke-width="2"/>
+<text x="472.0" y="84" text-anchor="middle" font-weight="600" fill="#1f2328">3. Splat</text>
+<text x="472.0" y="106" text-anchor="middle" font-size="11.5" fill="#1f2328">Each texel becomes</text>
+<text x="472.0" y="122" text-anchor="middle" font-size="11.5" fill="#1f2328">a small square at</text>
+<text x="472.0" y="138" text-anchor="middle" font-size="11.5" fill="#1f2328">the point it saw</text>
+<rect x="576" y="60" width="160" height="96" rx="8" fill="none" fill-opacity="1" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="656.0" y="84" text-anchor="middle" font-weight="600" fill="#1f2328">4. View</text>
+<text x="656.0" y="106" text-anchor="middle" font-size="11.5" fill="#59636e">The camera draws</text>
+<text x="656.0" y="122" text-anchor="middle" font-size="11.5" fill="#59636e">those squares at</text>
+<text x="656.0" y="138" text-anchor="middle" font-size="11.5" fill="#59636e">full resolution</text>
+</svg>

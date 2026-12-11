@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 712" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" role="img" aria-label="Each stage was added because the one above it hit a bug">
+<defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8f98"/></marker></defs>
+<rect width="760" height="712" fill="#ffffff"/>
+<text x="24" y="34" font-size="15" font-weight="600" fill="#1f2328">Each stage was added because the one above it hit a bug</text>
+<path d="M424.0 120V142" fill="none" stroke="#8a8f98" stroke-width="1.25" marker-end="url(#b)"/>
+<path d="M424.0 200V222" fill="none" stroke="#8a8f98" stroke-width="1.25" marker-end="url(#b)"/>
+<path d="M424.0 280V302" fill="none" stroke="#8a8f98" stroke-width="1.25" marker-end="url(#b)"/>
+<path d="M424.0 360V382" fill="none" stroke="#8a8f98" stroke-width="1.25" marker-end="url(#b)"/>
+<path d="M424.0 440V462" fill="none" stroke="#8a8f98" stroke-width="1.25" marker-end="url(#b)"/>
+<path d="M424.0 520V542" fill="none" stroke="#8a8f98" stroke-width="1.25" marker-end="url(#b)"/>
+<path d="M424.0 600V622" fill="none" stroke="#8a8f98" stroke-width="1.25" marker-end="url(#b)"/>
+<rect x="112" y="64" width="624" height="56" rx="8" fill="#4f6bed" fill-opacity="0.12" stroke="#4f6bed" stroke-width="2"/>
+<text x="24" y="97" font-size="11.5" fill="#59636e">Oct 31</text>
+<text x="128" y="87" font-weight="600" fill="#1f2328">Plan: one cube probe near the camera, snapped to a 2 m grid</text>
+<text x="128" y="107" font-size="11.5" fill="#59636e">Crossfade and an eye probe planned as later polish</text>
+<rect x="112" y="144" width="624" height="56" rx="8" fill="none" fill-opacity="1" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="24" y="177" font-size="11.5" fill="#59636e">Nov 1</text>
+<text x="128" y="167" font-weight="600" fill="#1f2328">Phase 6: the grid probe alone</text>
+<text x="128" y="187" font-size="11.5" fill="#59636e">Broke: holes were 15.6% of the screen on a pillar walk; a pop at every cell</text>
+<rect x="112" y="224" width="624" height="56" rx="8" fill="none" fill-opacity="1" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="24" y="257" font-size="11.5" fill="#59636e">Nov 1</text>
+<text x="128" y="247" font-weight="600" fill="#1f2328">Phase 8: + a previous probe that crossfades, + an eye probe every frame</text>
+<text x="128" y="267" font-size="11.5" fill="#59636e">Holes to 0%; new cost: 36 viewports ran out the D3D12 descriptor heap</text>
+<rect x="112" y="304" width="624" height="56" rx="8" fill="none" fill-opacity="1" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="24" y="337" font-size="11.5" fill="#59636e">Nov 1 to 3</text>
+<text x="128" y="327" font-weight="600" fill="#1f2328">+ probe placement: nearest visible cell, ceiling sweep, snap above the eye</text>
+<text x="128" y="347" font-size="11.5" fill="#59636e">Forced by: the probe sat up to 1.5 m away, inside roofs and behind pillars</text>
+<rect x="112" y="384" width="624" height="56" rx="8" fill="none" fill-opacity="1" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="24" y="417" font-size="11.5" fill="#59636e">Nov 24</text>
+<text x="128" y="407" font-weight="600" fill="#1f2328">+ a prop probe pair, with shadow-only twins</text>
+<text x="128" y="427" font-size="11.5" fill="#59636e">Forced by: a rock within 1 m of the probe hid a big part of the room</text>
+<rect x="112" y="464" width="624" height="56" rx="8" fill="none" fill-opacity="1" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="24" y="497" font-size="11.5" fill="#59636e">Nov 24</text>
+<text x="128" y="487" font-weight="600" fill="#1f2328">+ a far probe for everything past 12 m, moved only every 8 m</text>
+<text x="128" y="507" font-size="11.5" fill="#59636e">Forced by: a basin 19 m away was re-sampled at every 2 m cell change</text>
+<rect x="112" y="544" width="624" height="56" rx="8" fill="none" fill-opacity="1" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="24" y="577" font-size="11.5" fill="#59636e">Nov 24</text>
+<text x="128" y="567" font-weight="600" fill="#1f2328">World texels: fixed 2.5 cm squares replace probe texels</text>
+<text x="128" y="587" font-size="11.5" fill="#59636e">Forced by: texel size jumped up to 5x at a wall on each cell change</text>
+<rect x="112" y="624" width="624" height="56" rx="8" fill="none" fill-opacity="1" stroke="#8a8f98" stroke-width="1.25"/>
+<text x="24" y="657" font-size="11.5" fill="#59636e">Nov 26</text>
+<text x="128" y="647" font-weight="600" fill="#1f2328">Shading out of the capture: fog from the camera, Lambert diffuse</text>
+<text x="128" y="667" font-size="11.5" fill="#59636e">Forced by: each probe captured its own fog and view-dependent brightness</text>
+</svg>
